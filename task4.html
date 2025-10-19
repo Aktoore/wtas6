@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 4 - Creating & Removing Elements</title>
+</head>
+<body>
+  <nav style="background:#333; padding:10px; text-align:center;">
+    <a href="index.html" style="color:white; margin:0 10px;">Task 0</a>
+    <a href="task1.html" style="color:white; margin:0 10px;">Task 1</a>
+    <a href="task2.html" style="color:white; margin:0 10px;">Task 2</a>
+    <a href="task3.html" style="color:white; margin:0 10px;">Task 3</a>
+    <a href="task4.html" style="color:white; margin:0 10px;">Task 4</a>
+    <a href="task5.html" style="color:white; margin:0 10px;">Task 5</a>
+    <a href="task6.html" style="color:white; margin:0 10px;">Task 6</a>
+    <a href="task7.html" style="color:white; margin:0 10px;">Task 7</a>
+    <a href="task8.html" style="color:white; margin:0 10px;">Task 8</a>
+  </nav>
+
+  <h2>Creating and Removing List Items</h2>
+  <ul id="myList">
+    <li>Item 1</li>
+    <li>Item 2</li>
+  </ul>
+  <button onclick="addItem()">Add Item</button>
+  <button onclick="removeItem()">Remove Item</button>
+
+  <script>
+    function addItem() {
+      const list = document.getElementById("myList");
+      const newItem = document.createElement("li");
+      newItem.textContent = "New Item " + (list.children.length + 1);
+      list.appendChild(newItem);
+    }
+    function removeItem() {
+      const list = document.getElementById("myList");
+      if (list.lastElementChild) {
+        list.removeChild(list.lastElementChild);
+      }
+    }
+  </script>
+</body>
+</html>

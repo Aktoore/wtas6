@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 6 - Keyboard Events</title>
+</head>
+<body>
+  <nav style="background:#333; padding:10px; text-align:center;">
+    <a href="index.html" style="color:white; margin:0 10px;">Task 0</a>
+    <a href="task1.html" style="color:white; margin:0 10px;">Task 1</a>
+    <a href="task2.html" style="color:white; margin:0 10px;">Task 2</a>
+    <a href="task3.html" style="color:white; margin:0 10px;">Task 3</a>
+    <a href="task4.html" style="color:white; margin:0 10px;">Task 4</a>
+    <a href="task5.html" style="color:white; margin:0 10px;">Task 5</a>
+    <a href="task6.html" style="color:white; margin:0 10px;">Task 6</a>
+    <a href="task7.html" style="color:white; margin:0 10px;">Task 7</a>
+    <a href="task8.html" style="color:white; margin:0 10px;">Task 8</a>
+  </nav>
+
+  <h2>Keyboard Events</h2>
+  <input type="text" id="inputBox" placeholder="Type something..." onkeyup="showValue()">
+  <p id="displayText"></p>
+
+  <script>
+    function showValue() {
+      const input = document.getElementById("inputBox").value;
+      document.getElementById("displayText").innerText = "You typed: " + input;
+    }
+  </script>
+</body>
+</html>
